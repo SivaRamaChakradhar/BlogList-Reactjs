@@ -1,0 +1,20 @@
+/* Write your CSS code here */
+.item {
+  width: 100%;
+  margin: 0;
+}
+.head-date {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.title {
+  font-family: 'Roboto';
+  font-size: 18px;
+}
+.pdate {
+  color: #9aa5b1;
+}
+.des {
+  color: #9aa5b1;
+}
